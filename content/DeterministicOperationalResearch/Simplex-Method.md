@@ -1,5 +1,5 @@
 ---
-title: "单纯形法"
+title: "Simplex Method"
 type: lecture-note
 status: draft
 cssclasses: [latex-note]

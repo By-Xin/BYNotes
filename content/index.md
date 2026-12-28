@@ -62,9 +62,9 @@ title: BYNotes
     <ol>
       <li>
         <time datetime="2026-12-28">December 28, 2026</time>
-        <h3>The simplex method</h3>
+        <h3>Simplex Method</h3>
         <p>
-          The new <a href="./DeterministicOperationalResearch/Simplex-Method">simplex method note</a>
+          The new <a href="./DeterministicOperationalResearch/Simplex-Method">Simplex Method</a> note
           in <a href="./DeterministicOperationalResearch/">Deterministic Operational Research (SJTU, 2026)</a>
           shows how reduced costs guide a pivot, how to find a starting basis, and how Bland’s rule prevents cycling.
         </p>
