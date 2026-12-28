@@ -13,6 +13,7 @@ Notes for 运筹学：确定性模型, Shanghai Jiao Tong University, Fall 2026,
 | # | Note | Status |
 | --- | --- | --- |
 | 1 | [Convex Geometry and Convex Optimization Foundations](./Convex-Geometry-and-Optimization.md) · [PDF](./convex-geometry/Convex-Geometry-and-Optimization.pdf) · [LaTeX](./convex-geometry/Convex-Geometry-and-Optimization-LaTeX.zip) | draft |
+| 2 | [单纯形法 (Simplex Method)](./Simplex-Method.md) · [PDF](./simplex/Simplex-Method.pdf) · [LaTeX](./simplex/Simplex-Method-LaTeX.zip) | draft |
 
 ## Concept Map
 
@@ -20,6 +21,7 @@ Notes for 运筹学：确定性模型, Shanghai Jiao Tong University, Fall 2026,
 - Projections, normal and tangent cones, and proximal operators.
 - Separation, supporting hyperplanes, support functions, and Farkas lemma.
 - Polyhedra, basic feasible solutions, degeneracy, extreme points, and extreme rays.
+- Simplex pivots, reduced costs, the minimum ratio test, initialization, and cycling.
 
 ## References
 

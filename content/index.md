@@ -61,6 +61,15 @@ title: BYNotes
     <h2 id="recent-updates">Recent Updates</h2>
     <ol>
       <li>
+        <time datetime="2026-12-28">December 28, 2026</time>
+        <h3>The simplex method</h3>
+        <p>
+          The new <a href="./DeterministicOperationalResearch/Simplex-Method">simplex method note</a>
+          in <a href="./DeterministicOperationalResearch/">Deterministic Operational Research (SJTU, 2026)</a>
+          shows how reduced costs guide a pivot, how to find a starting basis, and how Bland’s rule prevents cycling.
+        </p>
+      </li>
+      <li>
         <time datetime="2026-11-12">November 12, 2026</time>
         <h3>Convex Geometry and Convex Optimization Foundations</h3>
         <p>
@@ -77,17 +86,6 @@ title: BYNotes
           to <a href="./Microeconomics/">Advanced Microeconomics</a>, covering
           revealed preference, expected utility, risk attitudes, and stochastic
           choice, with proofs, diagrams, and a downloadable PDF.
-        </p>
-      </li>
-      <li>
-        <time datetime="2026-10-01">October 1, 2026</time>
-        <h3>Proximal three-point identity</h3>
-        <p>
-          Added
-          <a href="./ShortNotes/1.Proximal-Three-Point-Identity"
-            >Proximal three-point identity</a
-          > to <a href="./ShortNotes/">Short Notes</a>, deriving the proximal
-          three-point bound and its mirror descent and composite versions.
         </p>
       </li>
     </ol>
